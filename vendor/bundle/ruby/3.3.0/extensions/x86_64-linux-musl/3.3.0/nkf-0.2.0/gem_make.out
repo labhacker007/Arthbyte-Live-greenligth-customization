@@ -1,0 +1,18 @@
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/nkf-0.2.0/ext/nkf
+/usr/local/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-lbtx3e sitelibdir\=./.gem.20250709-16-lbtx3e clean
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-lbtx3e sitelibdir\=./.gem.20250709-16-lbtx3e
+compiling nkf.c
+linking shared-object nkf.so
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-lbtx3e sitelibdir\=./.gem.20250709-16-lbtx3e install
+/usr/bin/install -c -m 0755 nkf.so ./.gem.20250709-16-lbtx3e
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-lbtx3e sitelibdir\=./.gem.20250709-16-lbtx3e clean
