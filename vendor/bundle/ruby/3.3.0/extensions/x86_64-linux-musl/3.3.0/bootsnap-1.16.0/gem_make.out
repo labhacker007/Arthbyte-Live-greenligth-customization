@@ -1,0 +1,18 @@
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.16.0/ext/bootsnap
+/usr/local/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.16.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-mw4dwk sitelibdir\=./.gem.20250709-16-mw4dwk clean
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.16.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-mw4dwk sitelibdir\=./.gem.20250709-16-mw4dwk
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.so
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.16.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-mw4dwk sitelibdir\=./.gem.20250709-16-mw4dwk install
+/usr/bin/install -c -m 0755 bootsnap.so ./.gem.20250709-16-mw4dwk/bootsnap
+
+current directory: /usr/src/app/vendor/bundle/ruby/3.3.0/gems/bootsnap-1.16.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20250709-16-mw4dwk sitelibdir\=./.gem.20250709-16-mw4dwk clean
